@@ -1,0 +1,67 @@
+:root {
+  color: #202124;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 290px;
+}
+
+main {
+  padding: 15px;
+}
+
+header {
+  align-items: center;
+  display: flex;
+  gap: 9px;
+  margin-bottom: 13px;
+}
+
+header img {
+  display: block;
+  flex: 0 0 auto;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.eyebrow {
+  color: #5f6368;
+  font-size: 12px;
+  margin: 1px 0 0;
+}
+
+p {
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 0 0 12px;
+}
+
+button {
+  background: #1a73e8;
+  border: 1px solid #1a73e8;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  padding: 8px 12px;
+}
+
+button:hover {
+  background: #185abc;
+  border-color: #185abc;
+}
+
+button[hidden] {
+  display: none;
+}
+
+.note {
+  color: #5f6368;
+  font-size: 12px;
+  margin-top: 12px;
+}

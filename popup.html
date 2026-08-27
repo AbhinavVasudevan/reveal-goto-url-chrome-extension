@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Goto URL Viewer</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icons/reveal-icon-48.png" width="32" height="32" alt="">
+        <div>
+          <h1>Goto URL Viewer</h1>
+          <p class="eyebrow">Reveal the destination</p>
+        </div>
+      </header>
+      <p id="status" role="status">Checking destination access…</p>
+      <button id="access-button" type="button">Enable destination lookups</button>
+      <p class="note">The extension follows Google’s redirect without cookies, shows the final address beside each result, and lets you copy it.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
